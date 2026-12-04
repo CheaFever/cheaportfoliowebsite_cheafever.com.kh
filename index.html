@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
-  <title>CHOEM SOKCHEA | FULL STACK WEB DEVELOPER& UI/UX Specialist</title>
+  <title>CHOEM SOKCHEA | Junior Back-End Developer / Laravel Developer</title>
   
   <link rel="icon" type="image/png" href="./IMAGES/cv.png" />
   
@@ -133,83 +133,138 @@
       background-image: radial-gradient(rgba(56, 189, 248, 0.12) 1px, transparent 1px);
       background-size: 24px 24px;
     }
+/* =======================================================
+   FUTURISTIC FLYING CYBER ROBOT (PURE CSS UPGRADE)
+======================================================= */
+#flyingCyberBot {
+  position: fixed;
+  z-index: 60;
+  pointer-events: auto;
+  cursor: pointer;
+  user-select: none;
+  width: 115px;
+  height: 115px;
+  left: 25px;
+  top: 120px;
+  animation: robotScreenPatrol 26s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite alternate;
+  will-change: transform;
+  /* បន្ថែមស្រមោលពន្លឺ ២ ជាន់ (Cyan + Indigo) ឱ្យស៊ីជាមួយ Theme គេហទំព័រ */
+  filter: drop-shadow(0 0 12px rgba(56, 189, 248, 0.85))
+          drop-shadow(0 0 25px rgba(99, 102, 241, 0.45));
+  transition: filter 0.3s ease;
+}
 
-    /* =======================================================
-       FUTURISTIC FLYING CYBER ROBOT / DRONE (SMOOTH PATROL)
-    ======================================================= */
-    #flyingCyberBot {
-      position: fixed;
-      z-index: 60;
-      pointer-events: auto;
-      cursor: pointer;
-      user-select: none;
-      width: 110px;
-      height: 110px;
-      left: 20px;
-      top: 120px;
-      animation: robotScreenPatrol 24s ease-in-out infinite alternate;
-      will-change: transform;
-      filter: drop-shadow(0 0 16px rgba(56, 189, 248, 0.7));
-      transition: filter 0.2s ease;
-    }
+/* បង្កើតរង្វង់ Hologram ពន្លឺវិលជុំវិញខ្លួន Robot ដោយប្រើ CSS ::before មិនបាច់ថែម HTML */
+#flyingCyberBot::before {
+  content: "";
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+  border: 1.5px dashed rgba(56, 189, 248, 0.5);
+  box-shadow: inset 0 0 12px rgba(56, 189, 248, 0.25);
+  animation: hudSpin 10s linear infinite;
+  pointer-events: none;
+}
 
-    #flyingCyberBot:hover {
-      filter: drop-shadow(0 0 24px rgba(56, 189, 248, 1)) drop-shadow(0 0 35px rgba(99, 102, 241, 0.7));
-    }
+/* បង្កើតរង្វង់ទី ២ វិលបញ្ច្រាសទិសគ្នា */
+#flyingCyberBot::after {
+  content: "";
+  position: absolute;
+  inset: 4px;
+  border-radius: 50%;
+  border-top: 2px solid rgba(129, 140, 248, 0.7);
+  border-bottom: 2px solid rgba(56, 189, 248, 0.7);
+  border-left: 2px solid transparent;
+  border-right: 2px solid transparent;
+  animation: hudSpinReverse 6s linear infinite;
+  pointer-events: none;
+}
 
-    @keyframes robotScreenPatrol {
-      0% {
-        transform: translate3d(0, 0, 0) rotate(-2deg);
-      }
-      25% {
-        transform: translate3d(calc(40vw), 60px, 0) rotate(4deg);
-      }
-      50% {
-        transform: translate3d(calc(75vw - 100px), 260px, 0) rotate(-3deg);
-      }
-      75% {
-        transform: translate3d(calc(30vw), 480px, 0) rotate(5deg);
-      }
-      100% {
-        transform: translate3d(calc(10vw), 220px, 0) rotate(-4deg);
-      }
-    }
+/* ពេលដាក់ Mouse ពីលើ វានឹងឈប់ហោះមួយភ្លែត ហើយបញ្ចេញពន្លឺខ្លាំង */
+#flyingCyberBot:hover {
+  animation-play-state: paused;
+  filter: drop-shadow(0 0 18px rgba(56, 189, 248, 1))
+          drop-shadow(0 0 38px rgba(139, 92, 246, 0.9))
+          brightness(1.15);
+}
 
-    .robot-body-hover {
-      animation: robotHoverVibe 2.4s ease-in-out infinite alternate;
-    }
-    @keyframes robotHoverVibe {
-      0% { transform: translateY(0px); }
-      50% { transform: translateY(-8px) rotate(1deg); }
-      100% { transform: translateY(-16px) rotate(-1deg); }
-    }
+#flyingCyberBot:hover::before {
+  border-color: rgba(56, 189, 248, 0.95);
+  animation-duration: 3s;
+}
 
-    .robot-laser {
-      animation: laserPulse 1.6s ease-in-out infinite alternate;
-      transform-origin: top center;
-    }
-    @keyframes laserPulse {
-      0% { opacity: 0.25; transform: scaleX(0.7); }
-      100% { opacity: 0.95; transform: scaleX(1.15); }
-    }
+@keyframes hudSpin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
 
-    .thruster-glow {
-      animation: jetFlicker 0.35s ease-in-out infinite alternate;
-      transform-origin: center top;
-    }
-    @keyframes jetFlicker {
-      0% { opacity: 0.6; transform: scaleY(0.8); }
-      100% { opacity: 1; transform: scaleY(1.3); }
-    }
+@keyframes hudSpinReverse {
+  0% { transform: rotate(360deg); }
+  100% { transform: rotate(0deg); }
+}
 
-    .cyber-eye {
-      animation: eyeBlink 3.6s infinite;
-      transform-origin: center;
-    }
-    @keyframes eyeBlink {
-      0%, 94%, 98%, 100% { transform: scaleY(1); }
-      96% { transform: scaleY(0.1); }
-    }
+/* កែគន្លងហោះឱ្យរលូន ផ្អៀងតាមទិសដៅ និងកុំឱ្យសូវបាំងអក្សរចំកណ្តាល */
+@keyframes robotScreenPatrol {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(-6deg);
+  }
+  25% {
+    transform: translate3d(42vw, -20px, 0) rotate(8deg);
+  }
+  50% {
+    transform: translate3d(calc(82vw - 110px), 210px, 0) rotate(-7deg);
+  }
+  75% {
+    transform: translate3d(45vw, 440px, 0) rotate(6deg);
+  }
+  100% {
+    transform: translate3d(4vw, 310px, 0) rotate(-5deg);
+  }
+}
+
+/* ចលនាអណ្តែតឡើងចុះបែបសូន្យទំនាញ (Zero-Gravity) */
+.robot-body-hover {
+  animation: robotHoverVibe 2.4s ease-in-out infinite alternate;
+  transform-origin: center;
+}
+@keyframes robotHoverVibe {
+  0% { transform: translateY(0px) rotate(-1.5deg); }
+  50% { transform: translateY(-7px) rotate(1deg); }
+  100% { transform: translateY(-14px) rotate(2deg); }
+}
+
+/* កាំរស្មីឡាស៊ែរស្កេនកាន់តែភ្លឺច្បាស់ */
+.robot-laser {
+  animation: laserPulse 1.5s ease-in-out infinite alternate;
+  transform-origin: top center;
+  filter: drop-shadow(0 0 6px rgba(56, 189, 248, 0.8));
+}
+@keyframes laserPulse {
+  0% { opacity: 0.2; transform: scaleX(0.65) scaleY(0.9); }
+  100% { opacity: 0.95; transform: scaleX(1.2) scaleY(1.05); }
+}
+
+/* ភ្លើងហោះខាងក្រោមញ័រលឿនដូចម៉ាស៊ីន Jet ពិតៗ */
+.thruster-glow {
+  animation: jetFlicker 0.25s ease-in-out infinite alternate;
+  transform-origin: center top;
+  filter: drop-shadow(0 4px 8px rgba(56, 189, 248, 0.9));
+}
+@keyframes jetFlicker {
+  0% { opacity: 0.65; transform: scaleY(0.8) scaleX(0.95); }
+  100% { opacity: 1; transform: scaleY(1.35) scaleX(1.08); }
+}
+
+/* ភ្នែកលោតភ្លឹបភ្លែត និងមានពន្លឺ Neon */
+.cyber-eye {
+  animation: eyeBlink 3.6s infinite;
+  transform-origin: center;
+  filter: drop-shadow(0 0 4px #38bdf8);
+}
+@keyframes eyeBlink {
+  0%, 93%, 97%, 100% { transform: scaleY(1); }
+  95% { transform: scaleY(0.08); }
+}
   </style>
 </head>
 
@@ -385,7 +440,7 @@
 
           <!-- Role Subtitle -->
           <h2 class="text-2xl sm:text-3xl lg:text-4xl font-semibold text-slate-200">
-           Junior Full Stack Web Developer & Graphic Designer Specialist
+           Junior Back-End Developer / Laravel Developer& Graphic Designer Specialist
           </h2>
 
           <!-- Description -->
@@ -425,66 +480,56 @@
 
         <!-- Right Column: Dedicated macOS IDE Video Preview Card (Matching Image 2) -->
         <div class="lg:col-span-5 flex justify-center">
-          <div class="w-full max-w-lg rounded-2xl glass-card border border-cyan-500/30 overflow-hidden shadow-2xl shadow-cyan-950/40">
-            
-            <!-- macOS Window Header Bar -->
-            <div class="px-4 py-3 bg-[#080d1a] border-b border-slate-800/80 flex items-center justify-between">
-              <div class="flex items-center gap-2">
-                <span class="w-3 h-3 rounded-full bg-rose-500 inline-block"></span>
-                <span class="w-3 h-3 rounded-full bg-amber-500 inline-block"></span>
-                <span class="w-3 h-3 rounded-full bg-emerald-500 inline-block"></span>
-              </div>
-              <span class="text-xs font-mono text-slate-400 tracking-wider">developer_preview.mp4</span>
-              <span class="px-2 py-0.5 rounded text-[10px] font-mono font-bold bg-cyan-500/20 text-cyan-300 border border-cyan-500/30">
-                LIVE
-              </span>
-            </div>
+         <!-- ដំឡើងទទឹងពី 650px ទៅ 780px -->
+<div class="w-full max-w-[780px] rounded-2xl glass-card border border-cyan-500/30 overflow-hidden shadow-2xl shadow-cyan-950/40">
+  
+  <!-- macOS Window Header Bar -->
+  <div class="px-4 py-3 bg-[#080d1a] border-b border-slate-800/80 flex items-center justify-between">
+    <div class="flex items-center gap-2">
+      <span class="w-3 h-3 rounded-full bg-rose-500 inline-block"></span>
+      <span class="w-3 h-3 rounded-full bg-amber-500 inline-block"></span>
+      <span class="w-3 h-3 rounded-full bg-emerald-500 inline-block"></span>
+    </div>
+    <span class="text-xs font-mono text-slate-400 tracking-wider"></span>
+    <span class="px-2 py-0.5 rounded text-[10px] font-mono font-bold bg-cyan-500/20 text-cyan-300 border border-cyan-500/30">
+      LIVE
+    </span>
+  </div>
 
-            <!-- Video Display Container -->
-            <div class="relative bg-black aspect-[4/3] overflow-hidden">
-              <video 
-                id="heroVideo"
-                autoplay 
-                loop 
-                muted 
-                playsinline 
-                preload="auto" 
-                poster="./IMAGES/video-thumbnail.jpg"
-                class="w-full h-full object-cover">
-                <source src="./IMAGES/គ្រាន់តែកែរអោយវីដេអូនេះមានភាពទ.mp4" type="video/mp4">
-                Your browser does not support the video tag.
-              </video>
+  <!-- Video Display Container -->
+  <div class="relative bg-black w-full h-[580px] overflow-hidden">
+    <video 
+      id="heroVideo"
+      autoplay 
+      loop 
+      muted
+      playsinline 
+      preload="auto" 
+      poster="./IMAGES/video-thumbnail.jpg"
+      class="w-full h-full object-cover">
+      <source src="./IMAGES/គ្រាន់តែកែរអោយវីដេអូនេះមានភាពទ.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
 
-              <!-- Audio & Fullscreen Overlay Controls on Video -->
-              <div class="absolute top-3 right-3 z-10 flex items-center gap-1.5">
-                <button id="toggleAudioBtn" class="p-1.5 px-2.5 rounded-lg bg-black/60 backdrop-blur-md text-[11px] font-mono text-cyan-300 hover:text-white border border-cyan-500/40 flex items-center gap-1">
-                  <i class="bi bi-volume-mute-fill" id="audioIcon"></i>
-                  <span id="audioText">Muted</span>
-                </button>
-                <button id="expandVideoBtn" class="p-1.5 px-2 rounded-lg bg-black/60 backdrop-blur-md text-[11px] font-mono text-slate-300 hover:text-cyan-300 border border-slate-700 flex items-center" title="Fullscreen">
-                  <i class="bi bi-fullscreen"></i>
-                </button>
-              </div>
-            </div>
+  <!-- Under-Video Metrics Footer Bar -->
+  <div class="grid grid-cols-3 divide-x divide-slate-800 bg-[#070b16] py-3.5 text-center">
+    <div>
+      <div class="text-lg sm:text-xl font-bold font-mono text-cyan-400">10+</div>
+      <div class="text-[11px] text-slate-400 mt-0.5">Live Apps</div>
+    </div>
+    <div>
+      <div class="text-lg sm:text-xl font-bold font-mono text-indigo-400">20+</div>
+      <div class="text-[11px] text-slate-400 mt-0.5">Designs</div>
+    </div>
+    <div>
+      <div class="text-lg sm:text-xl font-bold font-mono text-emerald-400">100%</div>
+      <div class="text-[11px] text-slate-400 mt-0.5">Dedication</div>
+    </div>
+  </div>
 
-            <!-- Under-Video Metrics Footer Bar (Matching Image 2) -->
-            <div class="grid grid-cols-3 divide-x divide-slate-800 bg-[#070b16] py-3.5 text-center">
-              <div>
-                <div class="text-lg sm:text-xl font-bold font-mono text-cyan-400">10+</div>
-                <div class="text-[11px] text-slate-400 mt-0.5">Live Apps</div>
-              </div>
-              <div>
-                <div class="text-lg sm:text-xl font-bold font-mono text-indigo-400">20+</div>
-                <div class="text-[11px] text-slate-400 mt-0.5">Designs</div>
-              </div>
-              <div>
-                <div class="text-lg sm:text-xl font-bold font-mono text-emerald-400">100%</div>
-                <div class="text-[11px] text-slate-400 mt-0.5">Dedication</div>
-              </div>
-            </div>
-
-          </div>
-        </div>
+</div>
+        <!-- end -->
 
       </div>
     </div>
@@ -499,7 +544,7 @@
         About <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-indigo-400">Choem Sokchea</span>
       </h2>
       <p class="text-slate-400 text-sm sm:text-base mt-3">
-        Known professionally as CHEA-FEVER. A disciplined, detail-oriented Information Technology student and Front-End Developer with proven experience in team coordination, modern web design, and digital graphics.
+        Known professionally as CHEA-FEVER. A disciplined, detail-oriented Information Technology student and Junior Back-End Developer / Laravel Developer with proven experience in team coordination, modern web design, and digital graphics.
       </p>
     </div>
 
@@ -529,7 +574,7 @@
             Professional Profile
           </h3>
           <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
-            I am an Information Technology student at <strong class="text-white">Asia Euro University (AEU)</strong>. I specialize in designing and engineering high-conversion, responsive front-end interfaces, collaborating within Agile student teams, and bridging the gap between technical logic and graphic design aesthetics.
+            I am an Information Technology student at <strong class="text-white">Asia Euro University (AEU)</strong>. I specialize in designing and engineering high-conversion, responsive Junior Back-End Developer / Laravel Developerinterfaces, collaborating within Agile student teams, and bridging the gap between technical logic and graphic design aesthetics.
           </p>
           <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
             I maintain exceptional attention to detail, embrace rapid problem-solving, and have completed numerous real-world web applications and design systems ready for immediate commercial application.
@@ -568,7 +613,7 @@
             <span class="tech-badge text-[11px] px-2.5 py-0.5 rounded font-mono font-bold">Currently Enrolled</span>
             <h4 class="text-base font-bold text-white mt-1">Asia Euro University (AEU)</h4>
             <p class="text-xs font-semibold text-cyan-400">Bachelor of Science in Information Technology</p>
-            <p class="text-xs text-slate-400 mt-1">Focusing on front-end development, backend frameworks, database architectures, and networking.</p>
+            <p class="text-xs text-slate-400 mt-1">Focusing on Junior Back-End Developer / Laravel Developer, backend frameworks, database architectures, and networking.</p>
           </div>
 
           <div class="relative">
@@ -613,7 +658,7 @@
             <span class="text-[11px] px-2.5 py-0.5 rounded font-mono text-slate-400 bg-slate-800"> 2026</span>
             <h4 class="text-base font-bold text-white mt-1">Backend Web Developer</h4>
             <p class="text-xs text-slate-300">Etec Center </p>
-            <p class="text-xs text-slate-400 mt-1">Make and Fix API Testing Made Tour Tip Trip System 3 Month .</p>
+            <p class="text-xs text-slate-400 mt-1">Make and Fix API TSesting Made Tour Tip Trip System 3 Month .</p>
           </div>
 
           <div class="relative">
@@ -634,7 +679,7 @@
         Technical Skills &amp; <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-indigo-400">Tool Stack</span>
       </h2>
       <p class="text-slate-400 text-xs sm:text-sm md:text-base mt-3 max-w-2xl mx-auto leading-relaxed">
-        Comprehensive toolkit spanning front-end web development, backend MVC frameworks, databases, version control, and creative design software.
+        Comprehensive toolkit spanning Junior Back-End Developer / Laravel Developer, backend MVC frameworks, databases, version control, and creative design software.
       </p>
     </div>
 
@@ -939,7 +984,7 @@
           <div>
             <div class="flex items-center gap-2 mb-2">
               <span class="tech-badge text-[10px] font-mono px-2 py-0.5 rounded">Booking</span>
-              <span class="tech-badge text-[10px] font-mono px-2 py-0.5 rounded">Front-End</span>
+              <span class="tech-badge text-[10px] font-mono px-2 py-0.5 rounded">Junior Back-End Developer / Laravel Developer</span>
             </div>
             <h3 class="text-lg font-bold text-white group-hover:text-cyan-400 transition-colors">Event Ticket Booking System</h3>
             <p class="text-slate-400 text-xs mt-2 leading-relaxed">
@@ -1067,6 +1112,64 @@
           </div>
         </div>
       </div>
+   <!-- Project CV Project sevice  -->
+      <div class="glass-card rounded-2xl overflow-hidden flex flex-col border border-slate-800 hover:border-cyan-500/40 group">
+        <a href="https://cheafever.github.io/choem_sokchea_cv_professional_service.com.kh/" target="_blank" class="block relative overflow-hidden aspect-video bg-slate-950">
+          <img src="./IMAGES/CV Service.png " alt="GitLab Node.js Backend" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
+          <span class="absolute top-3 right-3 text-[11px] font-mono font-bold bg-orange-600 text-white px-2.5 py-1 rounded-md shadow">
+           CV Service <i class="bi bi-code-square ml-1"></i>
+          </span>
+        </a>
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-2 mb-2">
+              <span class="tech-badge text-[10px] font-mono px-2 py-0.5 rounded">HTML</span>
+              <span class="tech-badge text-[10px] font-mono px-2 py-0.5 rounded">CSS</span>
+              <span class="tech-badge text-[10px] font-mono px-2 py-0.5 rounded">JavaScript</span>
+            </div>
+            <h3 class="text-lg font-bold text-white group-hover:text-cyan-400 transition-colors">Service CV </h3>
+            <p class="text-slate-400 text-xs mt-2 leading-relaxed">
+              Provide CV template and contect telegram.
+            </p>
+          </div>
+          <div class="pt-4 mt-4 border-t border-slate-800/80 flex items-center justify-between">
+            <a href="https://cheafever.github.io/choem_sokchea_cv_professional_service.com.kh/" target="_blank" class="text-xs font-semibold text-cyan-400 hover:text-cyan-300 flex items-center gap-1.5">
+              Browse internet <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+<!-- end  -->
+ <!-- Project 8: GitLab Node Backend -->
+      <div class="glass-card rounded-2xl overflow-hidden flex flex-col border border-slate-800 hover:border-cyan-500/40 group">
+        <a href="https://cheafever.github.io/electontronicccacculatore.feverchea.com/" target="_blank" class="block relative overflow-hidden aspect-video bg-slate-950">
+          <img src="./IMAGES/Home System.png" alt="GitLab Node.js Backend" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
+          <span class="absolute top-3 right-3 text-[11px] font-mono font-bold bg-orange-600 text-white px-2.5 py-1 rounded-md shadow">
+            Calculate rental price for a house <i class="bi bi-code-square ml-1"></i>
+          </span>
+        </a>
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-2 mb-2">
+              <span class="tech-badge text-[10px] font-mono px-2 py-0.5 rounded">HTML</span>
+              <span class="tech-badge text-[10px] font-mono px-2 py-0.5 rounded">CSS</span>
+              <span class="tech-badge text-[10px] font-mono px-2 py-0.5 rounded">JavaScript</span>
+            </div>
+            <h3 class="text-lg font-bold text-white group-hover:text-cyan-400 transition-colors">Calculate rental price for  house System</h3>
+            <p class="text-slate-400 text-xs mt-2 leading-relaxed">
+            Calculate rental price for a house Clearly and export invoice PDF.
+            </p>
+          </div>
+          <div class="pt-4 mt-4 border-t border-slate-800/80 flex items-center justify-between">
+            <a href="https://gitlab.com/chiaposall/food_delivery_back_endbest" target="_blank" class="text-xs font-semibold text-cyan-400 hover:text-cyan-300 flex items-center gap-1.5">
+              Browse Internet <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+<!-- end  -->
 
       <!-- Project 9: Java Project Suite -->
       <div class="glass-card rounded-2xl overflow-hidden flex flex-col border border-slate-800 hover:border-cyan-500/40 group">
@@ -1553,10 +1656,10 @@
         </div>
         <div class="p-6 flex-1 flex flex-col justify-between">
           <div>
-            <span class="tech-badge text-[10px] font-mono px-2 py-0.5 rounded">Front-End & Full-Stack</span>
+            <span class="tech-badge text-[10px] font-mono px-2 py-0.5 rounded">Junior Back-End Developer / Laravel Developer</span>
             <h3 class="text-lg font-bold text-white mt-2 group-hover:text-cyan-400 transition-colors">Web Development Service</h3>
             <p class="text-slate-400 text-xs mt-2 leading-relaxed">
-              Custom responsive website design, single page apps, e-commerce stores, and high-performance front-end integrations.
+              Custom responsive website design, single page apps, e-commerce stores, and high-performance Junior Back-End Developer / Laravel Developer integrations.
             </p>
           </div>
           <a href="https://t.me/+855886700590" target="_blank" class="mt-4 inline-flex items-center text-xs font-bold text-cyan-400 hover:text-cyan-300">
@@ -1839,7 +1942,7 @@
           <span class="text-white font-bold tracking-tight font-mono text-lg">CHOEM SOKCHEA</span>
         </div>
         <p class="text-xs leading-relaxed text-slate-400">
-          Thank you for visiting my professional portfolio. Feel free to contact me for front-end developer vacancies, IT administration, or freelance software design projects.
+          Thank you for visiting my professional portfolio. Feel free to contact me for Junior Back-End Developer / Laravel Developervacancies, IT administration, or freelance software design projects.
         </p>
         <div class="pt-1">
           <a href="https://t.me/+855886700590" target="_blank" class="inline-flex items-center gap-2 text-xs font-mono text-emerald-400 bg-emerald-500/10 px-3 py-1.5 rounded-lg border border-emerald-500/20">
@@ -1937,7 +2040,7 @@
     const speechBubble = document.getElementById('botSpeechBubble');
     const greetings = [
       "👋 Hello HR Team! Hire Choem Sokchea!",
-      "🚀 100% Ready for Front-End Developer Roles!",
+      "🚀 100% Ready for Junior Back-End Developer / Laravel Developer Roles!",
       "⚡ Fast & Clean Codebase Engineered!",
       "💼 Let's schedule an interview today!"
     ];
