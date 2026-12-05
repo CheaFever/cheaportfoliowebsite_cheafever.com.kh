@@ -384,6 +384,8 @@
 
           <a href="#my_services" class="text-slate-300 hover:text-cyan-400 transition-colors">Services</a>
           <a href="#cv" class="text-slate-300 hover:text-cyan-400 transition-colors">Resume</a>
+          <!-- បន្ថែម Menu Certificate នៅទីនេះ -->
+          <a href="#certificates" class="text-slate-300 hover:text-cyan-400 transition-colors">Certificate</a>
         </div>
 
         <!-- HR Interview CTA -->
@@ -1931,7 +1933,189 @@
       </div>
     </div>
   </section>
+  <!-- =======================================================
+       CERTIFICATES & ACHIEVEMENTS SECTION
+  ======================================================= -->
+  <section id="certificates" class="py-16 relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-slate-800/60">
+    <div class="text-center max-w-3xl mx-auto mb-14">
+      <span class="tech-badge px-3.5 py-1 rounded-full text-xs font-mono font-semibold uppercase tracking-wider">
+        Verified Credentials
+      </span>
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-3">
+        My <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-indigo-400">Certificates</span>
+      </h2>
+      <p class="text-slate-400 text-sm sm:text-base mt-3">
+        Official academic diplomas, technical training certificates, and professional recognitions. Click the expand icon to view in full screen.
+      </p>
+    </div>
 
+    <!-- Responsive Grid: Mobile (1 col), Tablet (2 cols), Computer (3 cols) -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+      
+      <!-- Certificate Card 1 -->
+      <div class="cert-card glass-card rounded-2xl overflow-hidden flex flex-col border border-slate-800 hover:border-cyan-400/60 group transition-all">
+        <div class="relative aspect-[4/3] bg-slate-950 overflow-hidden">
+          <!-- ប្តូរទីតាំងរូបភាព Certificate របស់អ្នកនៅត្រង់ src -->
+          <img 
+            src="./IMAGES/Bacend Certificaat.jpg" 
+            alt="Full-Stack Web Development Certificate" 
+            class="cert-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" 
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent opacity-80 group-hover:opacity-60 transition-opacity"></div>
+          
+          <!-- Full Screen Icon Button -->
+          <button 
+            type="button"
+            aria-label="View Full Screen Certificate"
+            class="open-cert-fullscreen absolute top-3.5 right-3.5 w-10 h-10 rounded-xl bg-slate-900/90 hover:bg-cyan-500 text-cyan-400 hover:text-slate-950 border border-cyan-500/40 flex items-center justify-center shadow-lg backdrop-blur-md transition-all duration-200 hover:scale-110 z-10"
+            title="View Full Screen">
+            <i class="bi bi-arrows-fullscreen text-base"></i>
+          </button>
+
+          <!-- Badge -->
+          <span class="absolute bottom-3 left-3.5 px-2.5 py-1 rounded-md text-[10px] font-mono font-bold bg-cyan-500/20 text-cyan-300 border border-cyan-500/30 backdrop-blur-sm">
+            <i class="bi bi-patch-check-fill mr-1"></i> VERIFIED
+          </span>
+        </div>
+
+        <div class="p-5 flex-1 flex flex-col justify-between bg-[#090f1d]/60">
+          <div>
+            <h3 class="cert-title text-base sm:text-lg font-bold text-white group-hover:text-cyan-400 transition-colors">
+              Back-End & Laravel Development
+            </h3>
+            <p class="cert-issuer text-xs text-slate-400 mt-1.5 flex items-center gap-1.5">
+              <i class="bi bi-building text-cyan-400"></i> ETEC Center &bull; 2026
+            </p>
+          </div>
+          <div class="pt-4 mt-4 border-t border-slate-800/80 flex items-center justify-between">
+            <span class="text-[11px] font-mono text-slate-400">ID: #CERT-2026-Oct_15</span>
+            <button type="button" class="open-cert-fullscreen text-xs font-semibold text-cyan-400 hover:text-cyan-300 flex items-center gap-1">
+              Full Screen <i class="bi bi-fullscreen"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certificate Card 2 -->
+      <div class="cert-card glass-card rounded-2xl overflow-hidden flex flex-col border border-slate-800 hover:border-cyan-400/60 group transition-all">
+        <div class="relative aspect-[4/3] bg-slate-950 overflow-hidden">
+          <img 
+            src="./IMAGES/Word POwer pont.jpg" 
+            alt="Computer Networking Certificate" 
+            class="cert-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" 
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent opacity-80 group-hover:opacity-60 transition-opacity"></div>
+          
+          <!-- Full Screen Icon Button -->
+          <button 
+            type="button"
+            aria-label="View Full Screen Certificate"
+            class="open-cert-fullscreen absolute top-3.5 right-3.5 w-10 h-10 rounded-xl bg-slate-900/90 hover:bg-cyan-500 text-cyan-400 hover:text-slate-950 border border-cyan-500/40 flex items-center justify-center shadow-lg backdrop-blur-md transition-all duration-200 hover:scale-110 z-10"
+            title="View Full Screen">
+            <i class="bi bi-arrows-fullscreen text-base"></i>
+          </button>
+
+          <span class="absolute bottom-3 left-3.5 px-2.5 py-1 rounded-md text-[10px] font-mono font-bold bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 backdrop-blur-sm">
+            <i class="bi bi-award-fill mr-1"></i> HONORS
+          </span>
+        </div>
+
+        <div class="p-5 flex-1 flex flex-col justify-between bg-[#090f1d]/60">
+          <div>
+            <h3 class="cert-title text-base sm:text-lg font-bold text-white group-hover:text-cyan-400 transition-colors">
+              Administration Word Excel Poweront 
+            </h3>
+            <p class="cert-issuer text-xs text-slate-400 mt-1.5 flex items-center gap-1.5">
+              <i class="bi bi-building text-cyan-400"></i> Asia Euro University (AEU)
+            </p>
+          </div>
+          <div class="pt-4 mt-4 border-t border-slate-800/80 flex items-center justify-between">
+            <span class="text-[11px] font-mono text-slate-400">ID: #CERT-May-31</span>
+            <button type="button" class="open-cert-fullscreen text-xs font-semibold text-cyan-400 hover:text-cyan-300 flex items-center gap-1">
+              Full Screen <i class="bi bi-fullscreen"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certificate Card 3 -->
+      <div class="cert-card glass-card rounded-2xl overflow-hidden flex flex-col border border-slate-800 hover:border-cyan-400/60 group transition-all">
+        <div class="relative aspect-[4/3] bg-slate-950 overflow-hidden">
+          <img 
+            src="./IMAGES/12 Certificate.jpg" 
+            alt="Graphic Design Certificate" 
+            class="cert-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" 
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent opacity-80 group-hover:opacity-60 transition-opacity"></div>
+          
+          <!-- Full Screen Icon Button -->
+          <button 
+            type="button"
+            aria-label="View Full Screen Certificate"
+            class="open-cert-fullscreen absolute top-3.5 right-3.5 w-10 h-10 rounded-xl bg-slate-900/90 hover:bg-cyan-500 text-cyan-400 hover:text-slate-950 border border-cyan-500/40 flex items-center justify-center shadow-lg backdrop-blur-md transition-all duration-200 hover:scale-110 z-10"
+            title="View Full Screen">
+            <i class="bi bi-arrows-fullscreen text-base"></i>
+          </button>
+
+          <span class="absolute bottom-3 left-3.5 px-2.5 py-1 rounded-md text-[10px] font-mono font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 backdrop-blur-sm">
+            <i class="bi bi-patch-check-fill mr-1"></i> CERTIFIED
+          </span>
+        </div>
+
+        <div class="p-5 flex-1 flex flex-col justify-between bg-[#090f1d]/60">
+          <div>
+            <h3 class="cert-title text-base sm:text-lg font-bold text-white group-hover:text-cyan-400 transition-colors">
+              12th grade diploma
+            </h3>
+            <p class="cert-issuer text-xs text-slate-400 mt-1.5 flex items-center gap-1.5">
+              <i class="bi bi-building text-cyan-400"></i> Sok An Tnleab Hight school
+            </p>
+          </div>
+          <div class="pt-4 mt-4 border-t border-slate-800/80 flex items-center justify-between">
+            <span class="text-[11px] font-mono text-slate-400">ID: #CERT-2024-03</span>
+            <button type="button" class="open-cert-fullscreen text-xs font-semibold text-cyan-400 hover:text-cyan-300 flex items-center gap-1">
+              Full Screen <i class="bi bi-fullscreen"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <!-- =======================================================
+       FULL-SCREEN CERTIFICATE MODAL LIGHTBOX
+  ======================================================= -->
+  <div id="certFullScreenModal" class="hidden fixed inset-0 z-[70] bg-black/95 backdrop-blur-md flex-col items-center justify-center p-3 sm:p-6">
+    
+    <!-- Top Header Bar in Full Screen -->
+    <div class="w-full max-w-6xl flex items-center justify-between pb-3 mb-2 border-b border-slate-800/80">
+      <div class="pr-4">
+        <h3 id="certModalTitle" class="text-sm sm:text-lg font-bold text-white truncate">Certificate Title</h3>
+        <p id="certModalIssuer" class="text-xs text-cyan-400 font-mono truncate">Issuer Information</p>
+      </div>
+      
+      <div class="flex items-center gap-2.5 shrink-0">
+        <!-- Download / Open Original Image -->
+        <a id="certDownloadBtn" href="" download class="px-3 py-2 rounded-xl bg-slate-800 hover:bg-cyan-500 text-slate-200 hover:text-slate-950 text-xs font-semibold transition-colors flex items-center gap-1.5" title="Download Certificate">
+          <i class="bi bi-download"></i> <span class="hidden sm:inline">Download</span>
+        </a>
+        <!-- Close Button -->
+        <button id="closeCertModal" aria-label="Close Full Screen" class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-rose-500/20 hover:bg-rose-600 text-rose-400 hover:text-white border border-rose-500/40 flex items-center justify-center text-xl font-bold transition-colors">
+          &times;
+        </button>
+      </div>
+    </div>
+
+    <!-- Full-Screen Image Container -->
+    <div class="flex-1 w-full max-w-6xl flex items-center justify-center overflow-hidden">
+      <img 
+        id="certModalImg" 
+        src="" 
+        alt="Full Screen Certificate" 
+        class="max-w-full max-h-[82vh] object-contain rounded-xl shadow-2xl border border-slate-700/70" 
+      />
+    </div>
+  </div>
   <footer class="mt-16 border-t border-slate-800/80 bg-[#03060e] text-slate-400 py-14 relative z-10">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
       
@@ -2165,6 +2349,71 @@
       document.addEventListener("keydown", function(e) {
         if (e.key === "Escape" && modal && !modal.classList.contains("hidden")) {
           closeModal();
+        }
+      });
+    });
+    // =======================================================
+    // FULL-SCREEN CERTIFICATE VIEWER LOGIC
+    // =======================================================
+    document.addEventListener("DOMContentLoaded", function () {
+      const certModal = document.getElementById("certFullScreenModal");
+      const certModalImg = document.getElementById("certModalImg");
+      const certModalTitle = document.getElementById("certModalTitle");
+      const certModalIssuer = document.getElementById("certModalIssuer");
+      const certDownloadBtn = document.getElementById("certDownloadBtn");
+      const closeCertBtn = document.getElementById("closeCertModal");
+
+      // ចាប់យករាល់ប៊ូតុង Full Screen ឬការចុចលើ Card Certificate
+      const fullScreenButtons = document.querySelectorAll(".open-cert-fullscreen");
+
+      fullScreenButtons.forEach((btn) => {
+        btn.addEventListener("click", function (e) {
+          e.stopPropagation();
+          const card = this.closest(".cert-card");
+          if (!card) return;
+
+          const img = card.querySelector(".cert-img");
+          const title = card.querySelector(".cert-title");
+          const issuer = card.querySelector(".cert-issuer");
+
+          if (img && certModal) {
+            certModalImg.src = img.src;
+            certDownloadBtn.href = img.src;
+            certModalTitle.textContent = title ? title.textContent.trim() : "Certificate";
+            certModalIssuer.textContent = issuer ? issuer.textContent.trim() : "";
+
+            certModal.classList.remove("hidden");
+            certModal.classList.add("flex");
+            document.body.style.overflow = "hidden";
+          }
+        });
+      });
+
+      function closeCertViewer() {
+        if (certModal) {
+          certModal.classList.add("hidden");
+          certModal.classList.remove("flex");
+          document.body.style.overflow = "auto";
+        }
+      }
+
+      if (closeCertBtn) {
+        closeCertBtn.addEventListener("click", closeCertViewer);
+      }
+
+      // ចុចលើផ្ទៃខ្មៅខាងក្រៅរូបភាពដើម្បីបិទ
+      if (certModal) {
+        certModal.addEventListener("click", function (e) {
+          if (e.target === certModal || e.target === certModalImg.parentElement) {
+            closeCertViewer();
+          }
+        });
+      }
+
+      // ចុចប៊ូតុង ESC លើ Keyboard ដើម្បីបិទ
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && certModal && !certModal.classList.contains("hidden")) {
+          closeCertViewer();
         }
       });
     });
